@@ -1,1 +1,1 @@
-Welcome to the wits-site-api wiki!
+Bem-vindo à Wiki do projeto Wits, seu companheiro para incremento de raciocínio lógico!
