@@ -1,4 +1,8 @@
+Para este projeto, estamos utilizando um banco de dados relacional MySQL + TypeORM para fazer as manipulações, tendo suporte para Typescript.
+
 ![image](https://github.com/user-attachments/assets/c723420d-569d-413e-9990-1b21f8e7f75e)
+
+
 ```
 Enum roles  {
   common
