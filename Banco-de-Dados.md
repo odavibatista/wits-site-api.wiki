@@ -1,6 +1,6 @@
 Para este projeto, estamos utilizando um banco de dados relacional MySQL + TypeORM para fazer as manipulações, tendo suporte para Typescript.
 
-![image](https://github.com/user-attachments/assets/ee4eaee2-75a1-463f-ae7c-b2ba0ef6c6c5)
+![image](https://github.com/user-attachments/assets/969508cc-2464-4089-9c70-ca6e9059add4)
 
 
 ```
@@ -23,6 +23,13 @@ Table courses {
   id_course integer [primary key, not null, increment]
   course_name varchar(50) [not null]
   points_worth integer(3) [not null]
+  created_at timestamp [not null]
+  updated_at timestamp [not null]
+}
+
+Table user_courses_concluded  {
+  user_id integer [ref: > users.id_user, not null]
+  course_id integer [primary key, ref: > courses.id_course, not null]
   created_at timestamp [not null]
   updated_at timestamp [not null]
 }
