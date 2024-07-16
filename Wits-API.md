@@ -1,1 +1,0 @@
-Bem-vindo à Wiki do projeto Wits, seu companheiro para incremento de raciocínio lógico!
