@@ -1,0 +1,1 @@
+2024. Todos os direitos reservados.
