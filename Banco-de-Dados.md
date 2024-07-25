@@ -1,4 +1,4 @@
-Para este projeto, estamos utilizando um banco de dados relacional MySQL + TypeORM para fazer as manipulações, tendo suporte para Typescript.
+Para este projeto, estamos utilizando um banco de dados relacional MySQL/PostgreSQL (compatibilidade com ambos) + TypeORM para fazer as manipulações, tendo suporte para Typescript.
 
 ![image](https://github.com/user-attachments/assets/969508cc-2464-4089-9c70-ca6e9059add4)
 
